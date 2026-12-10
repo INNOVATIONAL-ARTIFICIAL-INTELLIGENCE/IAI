@@ -8,9 +8,7 @@ creating a future where technology works for the greater good.
 
 You can read our full manifesto here
 
-  https://github.com/INNOVATIONAL-ARTIFICIAL-INTELLIGENCE/IAI/blob/main/IAI.Manifesto.md
-
-.
+https://github.com/INNOVATIONAL-ARTIFICIAL-INTELLIGENCE/IAI/blob/main/IAI.Manifesto-ENG.md.
 
 Καλώς ήρθατε στο Αποθετήριο IAI.
 ________________________________________________________________________________________________________
@@ -21,4 +19,4 @@ ________________________________________________________________________________
 
 Μπορείτε να διαβάσετε το πλήρες μανιφέστο μας εδώ 
 
-  https://github.com/INNOVATIONAL-ARTIFICIAL-INTELLIGENCE/IAI/blob/main/IAI.Manifesto.md
+https://github.com/INNOVATIONAL-ARTIFICIAL-INTELLIGENCE/IAI/blob/main/IAI.Manifesto-GR.md  
